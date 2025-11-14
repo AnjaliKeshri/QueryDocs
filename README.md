@@ -41,4 +41,5 @@ It allows users to upload PDFs and ask natural language questions, while the cha
 ✅ Session-based interaction for multiple chats  
 
 ---
-
+## Demo
+https://huggingface.co/spaces/Anjalikeshri/QueryDocs?logs=container
